@@ -150,6 +150,12 @@ go test ./...
 
 ---
 
+## 変更履歴
+
+主要な変更履歴は [docs/release-note.md](docs/release-note.md) を参照してください。
+
+---
+
 ## ライセンス
 
 本リポジトリの自作部分（`sharescan` のソースコード、`config.sample.json`、`docs/` 配下の文書、本READMEを含む）は、[MIT License](LICENSE) の下で提供されます。
